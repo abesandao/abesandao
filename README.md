@@ -15,8 +15,7 @@ I'm interested in using machine learning to analyze customer behavior and suppor
 ## 🚀 Currently Working On
 
 - **Game Development**: Making original games in Unity, including an RPG.
-- **3D Modeling**: Crafting furniture and gaming accessories (like mice!) in Blender.
-- **VRChat**: Designing and exploring immersive worlds.
+
 
 ## 🎮 Projects
 
