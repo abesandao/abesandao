@@ -1,37 +1,39 @@
-#about me
+# Hi, I'm Abe 👋
 
-### 🛠 Skills
-![Unity](https://img.shields.io/badge/Unity-black?style=for-the-badge&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+Second-year Informatics student, currently studying abroad in the U.S.
+I'm interested in using machine learning to analyze customer behavior and support business decisions.
+
+## 🛠️ Skills
+
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
-![VRChat](https://img.shields.io/badge/VRChat-1DB954?style=for-the-badge&logo=vrchat&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![VRChat](https://img.shields.io/badge/VRChat-1EB2A6?style=for-the-badge)
 
 ---
 
-### 🚀 Currently Working On
-* **RPG Development**: Creating an original RPG using Unity.
-* **3D Modeling**: Crafting furniture and gaming accessories (like mice!) in Blender.
-* **VRChat**: Designing and exploring immersive worlds.
+## 🚀 Currently Working On
 
----
+- **Game Development**: Making original games in Unity, including an RPG.
+- **3D Modeling**: Crafting furniture and gaming accessories (like mice!) in Blender.
+- **VRChat**: Designing and exploring immersive worlds.
 
+## 🎮 Projects
 
+I've published 5 games on [unityroom](YOUR_UNITYROOM_URL):
 
-### 📝 Learning
-* SQL **.
+- 2D Fighting Game
+- Ordinary RPG (ありきたりなRPG)
+- Golf Cart Race!!
+- Until the Candle Goes Out (ろうそくが消えるまで)
+- After-School Countdown (放課後カウントダウン)
 
+## 📝 Learning
 
-<!--
-**abesandao/abesandao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- SQL
+- Machine learning for customer behavior analysis
 
-Here are some ideas to get you started:
+## 📫 Connect
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [LinkedIn](YOUR_LINKEDIN_URL)
