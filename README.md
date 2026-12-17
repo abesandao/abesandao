@@ -21,7 +21,7 @@ I'm interested in using machine learning to analyze customer behavior and suppor
 
 ## 🎮 Projects
 
-I've published 5 games on [unityroom]https://unityroom.com/settings/games):
+I've published 5 games on [unityroom](https://unityroom.com/settings/games):
 
 - 2D Fighting Game
 - Ordinary RPG (ありきたりなRPG)
